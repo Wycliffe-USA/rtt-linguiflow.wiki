@@ -8,3 +8,4 @@
 1. You can preview the linguiflow app at <localhost:3000> using the phrase **all the nations**
 1. If you get `ImprtError: No module named couchdb` Type `sudo pip install couchdb`
   1. To check if couchdb is running, use the commands `service couchdb status` and `curl localhost:5984` The first should return `couchdb start/running, process <INT>`, the second `{"couchdb":"Welcome","uuid":"7a920997f1659d33c81cd5e9a31abaab","version":"1.5.0","vendor":{"name":"Ubuntu","version":"14.04"}}`
+1. If you cannot see <localhost:3000> and `netstat -ant | grep 3000` returns nothing, run `sudo service linguiflow start` 
