@@ -5,5 +5,6 @@
   1. Type `cd rtt-linguiflow/webserver/`
   1. Type `vagrant destroy -f && vargrant up && vagrant ssh`  You are now logged in to the new 	virtual machine.
   1. Resume from [Step 2](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-2---Preparing-Vagrant) Part 4.
-1. You can preview the linguiflow app at <localhost:3000> using the phrase all the nations
+1. You can preview the linguiflow app at <localhost:3000> using the phrase **all the nations**
 1. If you get `ImprtError: No module named couchdb` Type `sudo pip install couchdb`
+  1. To check if couchdb is running, use the commands `service couchdb status` and `curl localhost:5984`
