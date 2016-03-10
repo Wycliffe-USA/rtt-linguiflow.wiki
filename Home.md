@@ -10,7 +10,7 @@ Step 2: [Fork and clone the repository](https://github.com/Wycliffe-USA/rtt-ling
 
 Step 3: [Prepare Vagrant and VirtualBox](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-3---Preparing-Vagrant)
 
-Step 4: [Prepare the database]
+Step 4: [Prepare the database](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-4---Preparing-The-Database)
 
 Step 5: Ensure that the CouchDB module is installed
 
