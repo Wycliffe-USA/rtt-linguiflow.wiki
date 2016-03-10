@@ -12,6 +12,6 @@ Step 3: [Prepare Vagrant and VirtualBox](https://github.com/Wycliffe-USA/rtt-lin
 
 Step 4: [Prepare the database](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-4---Preparing-The-Database)
 
-Step 7: Check Futon database GUI
+Step 5: [Verify Futon database GUI integrity](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-5---Verify-the-Database-Data)
 
-Step 8: Check LinguiFlow GUI
+Step 6: [Check LinguiFlow GUI integrity]
