@@ -12,10 +12,6 @@ Step 3: [Prepare Vagrant and VirtualBox](https://github.com/Wycliffe-USA/rtt-lin
 
 Step 4: [Prepare the database](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-4---Preparing-The-Database)
 
-Step 5: Ensure that the CouchDB module is installed
-
-Step 6: Run scripts
-
 Step 7: Check Futon database GUI
 
 Step 8: Check LinguiFlow GUI
