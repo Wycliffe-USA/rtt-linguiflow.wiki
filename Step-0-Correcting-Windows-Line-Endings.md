@@ -47,3 +47,5 @@ If your operating system is Windows, then chances are your Git is not set to kee
 7. In Git shell, `git add .` Expect to see a lot of `warning: CRLF will be replaced by LF in file` as outputs
 
 8. In Git shell, `git commit -m "Normalize all the line endings"`
+
+9. Go to [Step 1](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-1---Preparing-The-Git-Repository)
