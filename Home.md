@@ -8,11 +8,9 @@ Step 1: [Download and install Vagrant and VirtualBox](https://github.com/Wycliff
 
 Step 2: [Fork and clone the repository](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-2---Preparing-The-Git-Repository)
 
-Step 3: [Prepare Vagrant](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-3---Preparing-Vagrant)
+Step 3: [Prepare Vagrant and VirtualBox](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-3---Preparing-Vagrant)
 
-Step 3: If on Windows, correct line endings
-
-Step 4: Start Vagrant and VirtualBox
+Step 4: [Prepare the database]
 
 Step 5: Ensure that the CouchDB module is installed
 
