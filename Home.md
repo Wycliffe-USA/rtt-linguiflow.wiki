@@ -6,7 +6,7 @@ Step 0: [If on Windows, correct line endings](https://github.com/Wycliffe-USA/rt
 
 Step 1: [Download and install Vagrant and VirtualBox](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Needed-Software)
 
-Step 2: [Fork and clone the repository]
+Step 2: [Fork and clone the repository](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-2---Preparing-The-Git-Repository)
 
 Step 2: Enter the proper branch
 
