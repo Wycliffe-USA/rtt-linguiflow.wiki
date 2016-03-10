@@ -4,7 +4,8 @@ If your operating system is Windows, then chances are your Git is not set to kee
 
 2. In a non-formatted text editor (preferably through `vim` or `nano`), save the following text into the file `.gitattributes` in your local repository's primary directory:
 
-```# Auto detect text files and perform LF normalization
+```
+# Auto detect text files and perform LF normalization
 
 * text=auto
 
@@ -34,7 +35,8 @@ If your operating system is Windows, then chances are your Git is not set to kee
 
 *.rtf     diff=astextplain
 
-*.RTF     diff=astextplain```
+*.RTF     diff=astextplain
+```
 
 3. In Git shell, `git add . -u` Expect to see a few `CRLF changed to LF`-type outputs.
 
