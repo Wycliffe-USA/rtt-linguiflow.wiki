@@ -12,4 +12,10 @@ Step 3: If on Windows, correct line endings
 
 Step 4: Start Vagrant and VirtualBox
 
-Step 5: Run scripts
+Step 5: Ensure that the CouchDB module is installed
+
+Step 6: Run scripts
+
+Step 7: Check Futon database GUI
+
+Step 8: Check LinguiFlow GUI
