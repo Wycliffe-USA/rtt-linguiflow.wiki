@@ -1,5 +1,5 @@
 1. Go to <https://github.com/Wycliffe-USA/rtt-linguiflow>     
-1. In the top right hand corner of the page, find and click on the "Fork" button.      
+1. In the top right hand corner of the page, find and click on the "Fork" button      
 1. Click “copy to clipboard" next to the HTTPS link. It should look like `https://github.com/_YOUR-GIT-USERNAME_/rtt-linguiflow.git`      
 1. Open GitShell (or whatever Git terminal you are using)     
 1. Navigate to where you want the repository stored, using `cd <dir>` to get into a directory and `cd ..` to move back a level     
