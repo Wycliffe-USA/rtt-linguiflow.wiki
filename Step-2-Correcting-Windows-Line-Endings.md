@@ -1,4 +1,6 @@
-If your operating system is Windows, then chances are your Git is not set to keep line endings as `\n` instead of `\r\n` (also known as "line feed" LF as opposed to "carriage return line feed" CRLF). Follow these steps to correct it.
+If your operating system is Windows, then there is a high chance your system is not set up to work with this project.
+
+chances are your Git is not set to keep line endings as `\n` instead of `\r\n` (also known as "line feed" LF as opposed to "carriage return line feed" CRLF). Follow these steps to correct it.
 
 1. In Git shell, `git config --global core.autocrlf true`
 2. In a non-formatted text editor (preferably through `vim` or `nano`), save the following text into the file `.gitattributes` in your local repository's primary directory:
