@@ -22,7 +22,7 @@ First, chances are your Git is not set to keep line endings as `\n` instead of `
      *.pdf     diff=astextplain
      *.PDF     diff=astextplain
      *.rtf     diff=astextplain
-     *.RTF     diff=astextplain>
+     *.RTF     diff=astextplain
      ```
 1. In Git shell, `git add . -u` Expect to see a few `CRLF changed to LF`-type outputs.
 1. In Git shell, `git commit -m "Saving files before refreshing line endings"`
