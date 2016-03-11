@@ -10,14 +10,18 @@ Step 1: [Fork and clone the repository](https://github.com/Wycliffe-USA/rtt-ling
 
 Step 2: [If on Windows, start fixing Windows issues](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-2-Correcting-Windows-Problems-(Pre-Vagrant-Setup))
 
-Step 3: [Prepare Vagrant and VirtualBox](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-3-Preparing-Vagrant-and-VirtualBox)
+Step 3: [Prepare Vagrant and VirtualBox](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-3-Preparing-Vagrant-And-VirtualBox)
 
 Step 4: [Finish fixing Windows issues](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-4-Correcting-Windows-Problems-(Post-Vagrant-Setup))
 
-Step 5: [Prepare the Database](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-5-Preparing-the-Database)
+Step 5: [Prepare the Database](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-5-Preparing-The-Database)
 
-Step 6: [Verify Futon Database Integrity](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-6-Verify-the-Database-Data)
+Step 6: [Verify Futon Database Integrity](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-6-Verify-The-Database-Data)
 
 Step 7: [Verify the Linguiflow GUI Integrity]()
 
 Check [here](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Notes-and-Errors) for documentation of common errors that may arise randomly and how to fix them.
+
+Check [here](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Useful-Links) for several helpful links.
+
+Check [here](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/View-For-The-Future) for a documentation of what still needs to be developed for the app.
