@@ -16,4 +16,4 @@ Step 4: [Finish fixing Windows issues](https://github.com/Wycliffe-USA/rtt-lingu
 
 Step 5: [Prepare the Database](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-5-Preparing-the-Database)
 
-Step 6: [Verify Futon Database Integrity](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-6-Verify-Futon-Database)
+Step 6: [Verify Futon Database Integrity](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-6-Verify-The-Database-Data)
