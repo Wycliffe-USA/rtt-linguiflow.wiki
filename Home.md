@@ -19,3 +19,5 @@ Step 5: [Prepare the Database](https://github.com/Wycliffe-USA/rtt-linguiflow/wi
 Step 6: [Verify Futon Database Integrity](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-6-Verify-the-Database-Data)
 
 Step 7: [Verify the Linguiflow GUI Integrity]()
+
+Check [here]() for documentation of common errors that may arise randomly and how to fix them.
