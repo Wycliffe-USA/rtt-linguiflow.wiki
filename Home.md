@@ -20,4 +20,4 @@ Step 6: [Verify Futon Database Integrity](https://github.com/Wycliffe-USA/rtt-li
 
 Step 7: [Verify the Linguiflow GUI Integrity]()
 
-Check [here]() for documentation of common errors that may arise randomly and how to fix them.
+Check [here](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Notes-and-Errors) for documentation of common errors that may arise randomly and how to fix them.
