@@ -8,12 +8,12 @@ Step 0: [Download and install Git, Vagrant, and VirtualBox](https://github.com/W
 
 Step 1: [Fork and clone the repository](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-1-Preparing-The-Git-Repository)
 
-Step 2: [If on Windows, correct line endings](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-2-Correcting-Windows-Problems-(Pre-Vagrant-Setup))
+Step 2: [If on Windows, start fixing Windows issues](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-2-Correcting-Windows-Problems-(Pre-Vagrant-Setup))
 
 Step 3: [Prepare Vagrant and VirtualBox](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-3-Preparing-Vagrant-and-VirtualBox)
 
-Step 4: [Prepare the database](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-4---Preparing-The-Database)
+Step 4: [Finish fixing Windows issues](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-4-Correcting-Windows-Problems-(Post-Vagrant-Setup))
 
-Step 5: [Verify Futon database GUI integrity](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-5---Verify-the-Database-Data)
+Step 5: [Prepare the Database](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-5-Preparing-the-Database)
 
-Step 6: [Check LinguiFlow GUI integrity]
+Step 6: [Verify Futon Database Integrity](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-6-Verify-Futon-Database)
