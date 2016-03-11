@@ -5,4 +5,4 @@
 1. Navigate back to `alignments`     
 1. In the top right hand corner, click on the dropdown `View` menu and select `alignments_by_srcWord`    
 1. Verify that this produces a series of key-value pairs that have a string as the key and a list of paired strings and numbers as the value    
-1. Go to [Step 6]
+1. Go to [Step 7]
