@@ -2,7 +2,7 @@ Welcome to the developer documentation for Wycliffe's Linguiflow Rapid Translati
 
 While you are probably an experienced developer who knows how to do most of the tools setup for this project, we're going to walk through each step bit by bit just in case you are new.
 
-**WARNING: IT IS _STRONGLY_ RECOMMENDED THAT OS X OR LINUX BE USED AS THE DEVELOPMENT OS. WINDOWS CAUSES MULTIPLE ISSUES!**
+**WARNING: IT IS _STRONGLY_ RECOMMENDED THAT OS X OR LINUX BE USED AS THE DEVELOPMENT OS. WINDOWS CAUSES MULTIPLE ISSUES! IF YOU CHOOSE TO DEVELOP IN WINDOWS, TAKE PARTICULAR NOTE OF STEP 2!**
 
 Step 0: [Download and install Git, Vagrant, and VirtualBox](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-0-Needed-Software)
 
