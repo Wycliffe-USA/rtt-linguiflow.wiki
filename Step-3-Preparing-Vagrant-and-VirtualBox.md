@@ -5,4 +5,4 @@
 1. Replace `127.0.0.1` with `0.0.0.0`
 1. Exit the file with `CTRL + X` then press `Y` and `ENTER` when prompted to save 
 1. Restart the service with `sudo service couchdb restart`  
-1. Proceed to [Step 4](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-4-Solving-Windows-Problems-(Post-Vagrant-Setup))
+1. Proceed to [Step 4](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-4-Correcting-Windows-Problems-(Post-Vagrant-Setup))
