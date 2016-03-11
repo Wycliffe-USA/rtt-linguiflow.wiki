@@ -34,8 +34,8 @@ First, chances are your Git is not set to keep line endings as `\n` instead of `
 Second, your node.js package manager (npm) most likely will not work on Vagrant. Before installing Vagrant, follow these steps:     
 1. In a non-formatted text editor (see above for examples), open `Vagrantfile` and add the following on line 3:    
      ```
-     config.vm.provider "virtualbox" do |v|
-          v.customize ["setextradata", :id, "VBoxInternal2/SharedFoldersEnableSymlinksCreate/vagrant", "1"]
+     config.vm.provider "virtualbox" do |v|    
+         v.customize ["setextradata", :id, "VBoxInternal2/SharedFoldersEnableSymlinksCreate/vagrant", "1"]
      end
      ```     
 1. If you have Windows 7+ Professional+ (i.e. Windows 7 or higher, Professional or higher):
