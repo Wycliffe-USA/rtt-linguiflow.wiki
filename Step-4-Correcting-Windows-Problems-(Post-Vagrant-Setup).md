@@ -2,7 +2,7 @@ If you are using Windows, chances are you got an error basically telling you tha
 
 1. In Git shell, `vagrant ssh` to run the Vagrant machine
 1. In Git shell, `cd /var/www/project/hackstack/`
-1. In Git shell, `cp ./project.json /var/`
+1. In Git shell, `cp ./package.json /var/`
 1. In Git shell, `cd /var/`
 1. In Git shell, `mkdir ./node_modules_rtt`
 1. In Git shell, `ln -s ./node_modules_rtt node_modules`
