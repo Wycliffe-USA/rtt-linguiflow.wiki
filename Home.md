@@ -8,7 +8,7 @@ Step 0: [Download and install Git, Vagrant, and VirtualBox](https://github.com/W
 
 Step 1: [Fork and clone the repository](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-1-Preparing-The-Git-Repository)
 
-Step 2: [If on Windows, correct line endings](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-2-Correcting-Windows-Line-Endings)
+Step 2: [If on Windows, correct line endings](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-2-Correcting-Windows-Problems-(Pre-Vagrant-Setup))
 
 Step 3: [Prepare Vagrant and VirtualBox](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-3-Preparing-Vagrant-and-VirtualBox)
 
