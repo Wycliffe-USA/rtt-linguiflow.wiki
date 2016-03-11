@@ -10,4 +10,4 @@ If you are using Windows, chances are you got an error basically telling you tha
 
 You should be able to run `node bin/www` and open up `localhost:3000` to show the Linguiflow GUI, once the output shows `[handlebars-precompiler] watching 7 files`. The Linguiflow GUI will not be populated yet.
 
-Continue to [Step 5]()
+Continue to [Step 5](https://github.com/Wycliffe-USA/rtt-linguiflow/wiki/Step-5-Preparing-The-Database)
